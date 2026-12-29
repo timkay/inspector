@@ -56,11 +56,5 @@
     "public_link": "https://play.google.com/apps/testing/com.thingcontrol.inspector",
     "version": "0.1.101",
     "verified_at": "2026-12-09T05:36:21.260936+00:00"
-  },
-  "testflight": {
-    "available": true,
-    "public_link": "https://testflight.apple.com/join/zwX4GcQ7",
-    "build_id": "7b74274e-07cd-41c2-968a-9d4cb83e141b",
-    "version": "0.1.101"
   }
 }

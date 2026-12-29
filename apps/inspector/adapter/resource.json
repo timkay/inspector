@@ -1,0 +1,6 @@
+{
+  "title": "Inspector adapters",
+  "assets": [
+    "java/org/nicotine/inspector/Picker.java"
+  ]
+}

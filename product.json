@@ -1,0 +1,9 @@
+{
+  "app": "inspector",
+  "tests": [
+    "tests/test_inspector_metadata.cjs",
+    "tests/test_inspector_printing.cjs",
+    "tests/test_inspector_markdown.cjs",
+    "tests/apk.cjs"
+  ]
+}
